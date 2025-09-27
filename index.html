@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Robux Store — Home</title>
+  <meta name="description" content="Robux Store — Jual Robux murah, cepat, dan terpercaya." />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- INITIAL NAME MODAL (shows on first visit / if no name saved) -->
+  <div id="nameModal" class="name-modal" role="dialog" aria-modal="true" aria-labelledby="nameModalTitle" hidden>
+    <div class="name-modal-card">
+      <h2 id="nameModalTitle">Halo! Siapa namamu?</h2>
+      <p class="muted">Masukkan namamu supaya namamu terdeteksi oleh sistem</p>
+      <form id="nameForm">
+        <label>
+          <span>Nama</span>
+          <input id="initialName" type="text" placeholder="Masukkan nama..." autocomplete="name" required />
+        </label>
+        <div class="name-actions">
+          <button type="submit" class="btn primary">Simpan & Lanjut</button>
+          <button type="button" id="skipName" class="btn ghost">Lewati</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="topbar-inner container">
+      <div class="brand-wrap">
+        <a class="brand" href="index.html">ROBUX<span>SHOP</span></a>
+        <div class="tiny-txt">Trusted • Fast • Cheap</div>
+      </div>
+
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" class="active">Home</a>
+        <a href="profile.html">Our Profile</a>
+        <a href="#headquarter">Headquarter</a>
+        <a href="#contact">Message Us</a>
+      </nav>
+
+      <div class="top-actions">
+        <!-- Our Profile pindah ke sidebar di designmu, tombol login dihapus -->
+        <button class="btn small primary">Buy Robux</button>
+        <button class="menu-btn" aria-label="toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO / WELCOME SECTION -->
+  <section class="section hero-section" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h2 id="welcome-text">Hi, Player, Welcome To Robux Store</h2>
+        <p class="lead">Beli Robux asli dengan proses cepat & aman. Pilih paket, bayar, Robux masuk — sederhana.</p>
+
+        <div class="hero-cta">
+          <a href="#contact" class="btn primary">Pesan Sekarang</a>
+          <a href="profile.html" class="btn ghost">Our Profile</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="visual-card">
+          <img src="https://picsum.photos/1000/600?grayscale&blur=1" alt="Robux banner random">
+          <div class="visual-tag">Hot Deal • Harga Terbaik</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LARGE BANNER FULL WIDTH -->
+  <section class="section banner-full">
+    <div class="banner-inner">
+      <img src="https://picsum.photos/1600/600?random=7" alt="Banner full" />
+      <div class="banner-overlay">
+        <h3>Limited Offer: Diskon Paket 20% Hari Ini</h3>
+        <p>Masukkan kode <strong>RBX20</strong> saat konfirmasi pembayaran.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR HEADQUARTER -->
+  <section id="headquarter" class="section headquarter-section">
+    <div class="container">
+      <h3 class="section-title">Our Headquarter</h3>
+      <p class="muted">Kami melayani pembelian secara langsung — cepat ke seluruh Indonesia.</p>
+
+      <div class="hq-grid">
+        <figure class="hq-item">
+          <div class="hq-circle">
+            <img src="https://picsum.photos/200?random=21" alt="Jakarta office">
+          </div>
+          <figcaption>Jakarta</figcaption>
+        </figure>
+
+        <figure class="hq-item">
+          <div class="hq-circle">
+            <img src="https://picsum.photos/200?random=22" alt="Bandung office">
+          </div>
+          <figcaption>Bandung</figcaption>
+        </figure>
+
+        <figure class="hq-item">
+          <div class="hq-circle">
+            <img src="https://picsum.photos/200?random=23" alt="Surabaya office">
+          </div>
+          <figcaption>Surabaya</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE US (complex: left form, right info box) -->
+  <section id="contact" class="section contact-complex">
+    <div class="container contact-grid">
+      <!-- left: form -->
+      <div class="contact-left">
+        <h3 class="section-title">Message Us / Pesan Robux</h3>
+        <p class="muted">Isi form pesanan, kami akan membalas atau memproses pesananmu segera.</p>
+
+        <form id="messageForm" class="order-form" novalidate>
+          <label>
+            <span>Nama</span>
+            <input id="name" name="name" type="text" placeholder="Nama lengkap" required>
+          </label>
+
+          <label>
+            <span>Nomor HP / Telegram</span>
+            <input id="phone" name="phone" type="text" placeholder="08xxxx atau @username" required>
+          </label>
+
+          <label>
+            <span>Paket Robux</span>
+            <select id="package" required>
+              <option value="">Pilih paket — contoh</option>
+              <option value="400">400 Robux — Rp18.000</option>
+              <option value="800">800 Robux — Rp34.000</option>
+              <option value="2000">2000 Robux — Rp80.000</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Metode Pembayaran</span>
+            <select id="payment" required>
+              <option value="">Pilih metode</option>
+              <option value="gopay">GOPAY</option>
+              <option value="bank">Bank Transfer</option>
+              <option value="ovo">OVO</option>
+            </select>
+          </label>
+
+          <label style="grid-column:1 / -1">
+            <span>Catatan (opsional)</span>
+            <textarea id="note" rows="3" placeholder="Masukkan username Roblox / catatan tambahan"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Kirim Pesanan</button>
+            <button type="button" id="clearBtn" class="btn ghost">Clear</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- right: order/info box -->
+      <aside class="contact-right" aria-live="polite">
+        <div class="info-box">
+          <h4>Order Summary</h4>
+          <div id="orderSummary" class="order-summary">
+            <div class="empty">Belum ada pesanan — isi form di sebelah kiri.</div>
+          </div>
+
+          <hr />
+
+          <h5>Contact & Support</h5>
+          <p class="muted small">
+            Waktu operasional: 09.00 — 22.00 WIB<br>
+            CS: <strong>@robuxshop_cs</strong><br>
+            Email: <strong>support@robuxshop.example</strong>
+          </p>
+
+          <div class="small-note muted">Pesanan akan diproses setelah konfirmasi & pembayaran.</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container small-footer">
+      <div>© 2025 Robux Store</div>
+      <div class="muted small">Created by You · Follow safety rules when sharing account info</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

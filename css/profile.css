@@ -1,0 +1,266 @@
+/* style.css — Profile page for Robux Store (purple / pixel vibe) */
+
+/* ========== Root & reset ========== */
+:root {
+  --bg: #0f0620;
+  --panel: #150a2b;
+  --accent: #9b5cf6;
+  --accent-2: #6f3ce8;
+  --muted: #c8bfea;
+  --glass: rgba(255, 255, 255, 0.03);
+  --radius: 12px;
+  --container: 1100px;
+  --fw-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+    sans-serif;
+  --fw-pixel: "Press Start 2P", monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  background: linear-gradient(180deg, var(--bg) 0%, #0b0520 100%);
+  color: var(--muted);
+  font-family: var(--fw-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* ========== Helpers ========== */
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+h1,
+h2,
+h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+p {
+  color: var(--muted);
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border-bottom: 3px solid rgba(155, 92, 246, 0.08);
+  padding: 14px 0;
+}
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.logo {
+  font-family: var(--fw-pixel);
+  color: var(--accent);
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.navbar a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.navbar a.active,
+.navbar a:hover {
+  background: rgba(155, 92, 246, 0.08);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ========== PROFILE HERO ========== */
+.profile {
+  padding: 48px 0;
+  text-align: center;
+  position: relative;
+}
+.profile .card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border-radius: 14px;
+  padding: 28px;
+  margin: 0 auto;
+  max-width: 900px;
+  border: 2px solid rgba(155, 92, 246, 0.05);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+.profile h2 {
+  font-family: var(--fw-pixel);
+  font-size: 20px;
+  color: var(--accent);
+}
+.profile p.lead {
+  font-size: 16px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+/* ========== VALUES / WHY CHOOSE US ========== */
+.values {
+  padding: 36px 0;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 6, 32, 0.02),
+    rgba(10, 4, 22, 0.02)
+  );
+}
+.value-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+.value-item {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border-radius: 12px;
+  padding: 18px;
+  border: 2px solid rgba(155, 92, 246, 0.05);
+  text-align: center;
+  min-height: 120px;
+}
+.value-item h3 {
+  color: #fff;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* ========== TEAM ========== */
+.team {
+  padding: 40px 0;
+}
+.team-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.team-member {
+  width: 220px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.01),
+    rgba(255, 255, 255, 0.005)
+  );
+  border-radius: 12px;
+  padding: 18px;
+  border: 2px solid rgba(155, 92, 246, 0.05);
+  text-align: center;
+}
+.team-member img {
+  width: 110px;
+  height: 110px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 6px solid rgba(155, 92, 246, 0.08);
+  display: block;
+  margin: 0 auto 12px;
+}
+.team-member h3 {
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+.team-member p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  padding: 20px 0;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  margin-top: 24px;
+  color: var(--muted);
+}
+footer a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+/* ========== SMALL UI TOUCHES ========== */
+.section-title {
+  font-family: var(--fw-pixel);
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* selection color */
+*::selection {
+  background: var(--accent-2);
+  color: #fff;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 980px) {
+  .value-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .team-member {
+    width: 200px;
+  }
+  .navbar ul {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  .value-list {
+    grid-template-columns: 1fr;
+  }
+  .team-list {
+    flex-direction: column;
+    align-items: center;
+  }
+  .profile .card {
+    padding: 18px;
+    margin: 0 12px;
+  }
+  .logo {
+    font-size: 14px;
+  }
+  .team-member {
+    width: 92%;
+  }
+}
